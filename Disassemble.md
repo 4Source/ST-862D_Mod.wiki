@@ -78,8 +78,8 @@ Remove the marked screws (2xPH2).
 ### Previus Steps
 - [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
 - [Remove the front panel](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-the-front-panel)
-- [Unplug handle connectors](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#unplug-connectors-1)
-- [Remove handle screws](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-screws-1)
+- [Unplug handle connectors](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#unplug-handle-connectors)
+- [Remove handle screws](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-handle-screws)
 
 ### Remove screws
 Only remove the marked screws (4xPH2).
