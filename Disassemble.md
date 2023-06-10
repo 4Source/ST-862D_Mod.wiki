@@ -62,12 +62,12 @@ All connections should now be loose and you can move the front panel away from t
 ### Previus Steps
 - [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
 - [Remove the front panel](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-the-front-panel)
-### Unplug connectors
+### Unplug handle connectors
 If you haven't already done so, remove the glue from the remaining connectors on the board so you can unplug them.
 
 <img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_FR-DIS_CON-M.jpg" alt="Front pannel with marked Connectors" width="49%">
 
-### Remove screws
+### Remove handle screws
 Remove the marked screws (2xPH2).
 
 <img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_FR-DIS_HD-M.jpg" alt="Front pannel with marked Screws" width="49%">
@@ -78,7 +78,9 @@ Remove the marked screws (2xPH2).
 ### Previus Steps
 - [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
 - [Remove the front panel](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-the-front-panel)
-- [Remove Handle](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-handle)
+- [Unplug handle connectors](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#unplug-connectors-1)
+- [Remove handle screws](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-screws-1)
+
 ### Remove screws
 Only remove the marked screws (4xPH2).
 
