@@ -1,5 +1,8 @@
 # Mainboard ST862D-P1
+<img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P1/ST862D-P1_original_schematic.jpg" alt="Schematic ST862D-P1" width="100%">
+
 [Schematic ST862-P1](https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P1/ST862D-P1_original_schematic.pdf)
+
 ## Connections
 | Ref. | Connector | Pin | Net        | Description                    |
 |------|-----------|-----|------------|--------------------------------|
@@ -11,7 +14,10 @@
 | J2   | AC-IN     | 3   | SW_L       | Switched phase                 |
 
 # Mainboard ST862D-P2
+<img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P2/ST862D-P2_original_schematic.jpg" alt="Schematic ST862D-P2" width="100%">
+
 [Schematic ST862-P2](https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P2/ST862D-P2_original_schematic.pdf)
+
 ## Connections
 | Ref. | Connector | Pin | Net        | Description                    |
 |------|-----------|-----|------------|--------------------------------|
