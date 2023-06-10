@@ -1,13 +1,3 @@
-# Table of contents
-- [Important](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#important)
-- [What you need](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#what-you-need)
-- [How to disassemble it](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#how-to-disassemble-it)
-  - [Open case](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#1-open-case)
-  - [Remove the front panel](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#2-remove-the-front-panel)
-  - [Remove Handle](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#3-remove-handle)
-  - [Remove mainboard](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#4-remove-mainboard)
-
-
 # Important
 Before you remove anything from your soldering station, make sure it matches exactly what is in this documentation, or take your own pictures so you can be sure you can reattach it.
 
@@ -15,15 +5,15 @@ Before you remove anything from your soldering station, make sure it matches exa
 - Screwdriver (PH2)
 - Wrench (7mm)
 
-# How to disassemble it
+# Disassemble
 ## 1 Open case
 ### 1.1 Unplug the power cord
 First, ***disconnect the power cord from the rear panel***. Otherwise there is danger to life due to the high-voltage parts inside the housing.
 ### 1.2 Remove screws
 Remove the marked screws (4xPH2) on the left and (4xPH2) on the right side. I recommend starting with the top ones as it relieves some tension.
 
-![Left Side of the Case with marked Screws](/doc/img/ST-862D_CL_LS-M.jpg) 
-![Right Side of the Case with marked Screws](/doc/img/ST-862D_CL_RS-M.jpg)
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_CL_LS-M.jpg|Left Side of the Case with marked Screws]]
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_CL_RS-M.jpg|Right Side of the Case with marked Screws]]
 
 ### 1.3 Remove panel
 When all (8xPH2) screws are removed, the case should slide up easily.
@@ -39,19 +29,19 @@ When all (8xPH2) screws are removed, the case should slide up easily.
 This step is very dangerous if you haven't unplugged the power cord. The cables carry high voltage even when the front panel power switch is off. 
 Remove the 4 connectors on the power button by pulling them one by one. Do not disconnect the other cables yet.
 
-![Inside of Front pannel with marked Power Connector](/doc/img/ST-862D_OP_FRRS_CON1-M.jpg)
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_FRRS_CON1-M.jpg|Inside of Front pannel with marked Power Connector]]
 
 ### 2.2 Remove screws
 Remove the marked screws (2xPH2) on the inside of the front panel. Also remove the marked screws (3xPH2) on the bottom of the device. Now the faceplate should be loose, but don't pull it out.
 
-![Inside of Front pannel with marked Screws](/doc/img/ST-862D_OP_FR-M.jpg)
-![Bottom of case with marked Screws](/doc/img/ST-862D_CL_BT-M.jpg)
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_FR-M.jpg|Inside of Front pannel with marked Screws]]
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_CL_BT-M.jpg|Bottom of case with marked Screws]]
 
 ### 2.3 Remove the hose
 To remove the hose you need to cut the marked zip ties. Then you can pull on the pipe and puncture the fan in the process.
 
-![Left Side of the case with marked zip tie on tube](/doc/img/ST-862D_OP_LS_TB-M.jpg)
-![Left Side of the case with unpluged tube](/doc/img/ST-862D_OP_LS_TB-DIS.jpg)
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_LS_TB-M.jpg|Left Side of the case with marked zip tie on tube]]
+[[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_LS_TB-DIS.jpg|Left Side of the case with unpluged tube]]
 
 ### 2.4 Unplug connectors
 To disconnect the other connectors, you must first remove the glue from those connectors so you can pull them off without damaging the connector. Because of this, the front panel must be detached to allow access to the glue on the bottom connectors. Not all connections have to be removed, only the marked connections have to be removed.
