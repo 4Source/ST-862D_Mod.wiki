@@ -9,7 +9,7 @@ Before you remove anything from your soldering station, make sure it matches exa
 ## Open case
 ### Unplug the power cord
 First, ***disconnect the power cord from the rear panel***. Otherwise there is danger to life due to the high-voltage parts inside the housing.
-### Remove screws
+### Remove case screws
 Remove the marked screws (4xPH2) on the left and (4xPH2) on the right side. I recommend starting with the top ones as it relieves some tension.
 
 [[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_CL_LS-M.jpg|Left Side of the Case with marked Screws]]
@@ -20,11 +20,9 @@ When all (8xPH2) screws are removed, the case should slide up easily.
 
 [[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_RS.jpg|Right Side of the Case with lifted Pannel]]
 
----
-
 ## Remove the front panel
 ### Previus Steps
-- [Open case](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#1-open-case)
+- [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
 ### Unplug the power switch
 This step is very dangerous if you haven't unplugged the power cord. The cables carry high voltage even when the front panel power switch is off. 
 Remove the 4 connectors on the power button by pulling them one by one. Do not disconnect the other cables yet.
@@ -60,11 +58,10 @@ All connections should now be loose and you can move the front panel away from t
 
 [[https://github.com/4Source/ST-862D_Mod/blob/master/doc/img/ST-862D_OP_TP_FR-DIS.jpg|Top of the Device with apart front plate]]
 
----
 ## Remove Handle
 ### Previus Steps
-- [Open case](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#1-open-case)
-- [Remove the front panel](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#2-remove-the-front-panel)
+- [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
+- [Remove the front panel](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-the-front-panel)
 ### Unplug connectors
 If you haven't already done so, remove the glue from the remaining connectors on the board so you can unplug them.
 
@@ -77,13 +74,11 @@ Remove the marked screws (2xPH2).
 
 ### ?
 
----
-
 ## Remove mainboard
 ### Previus Steps
-- [Open case](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#1-open-case)
-- [Remove the front panel](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#2-remove-the-front-panel)
-- [Remove Handle](https://github.com/4Source/ST-862D_Mod/blob/master/doc/ST-862D_Disassemble.md#3-remove-handle)
+- [Open case](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#open-case)
+- [Remove the front panel](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-the-front-panel)
+- [Remove Handle](https://github.com/4Source/ST-862D_Mod/wiki/Disassemble#remove-handle)
 ### Remove screws
 Only remove the marked screws (4xPH2).
 
