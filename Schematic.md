@@ -4,14 +4,78 @@
 [Schematic ST862-P1](https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P1/ST862D-P1_original_schematic.pdf)
 
 ## Connections
-| Ref. | Connector | Pin | Net        | Description                    |
-|------|-----------|-----|------------|--------------------------------|
-| J1   | AC-OUT    | 1   | ?          |                                |
-| J1   | AC-OUT    | 2   | NC         | Not Connected                  |
-| J1   | AC-OUT    | 3   | ?          |                                |
-| J2   | AC-IN     | 1   | SW_N       | Switched neutral               |
-| J2   | AC-IN     | 2   | NC         | Not Connected                  |
-| J2   | AC-IN     | 3   | SW_L       | Switched phase                 |
+### J1 AC-OUT
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | AC_N       | Neutral                        |
+| 2   | NC         | Not Connected                  |
+| 3   | AC_L       | Phase                          |
+
+### J2 AC-IN
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | SW_N       | Switched neutral               |
+| 2   | NC         | Not Connected                  |
+| 3   | SW_L       | Switched phase                 |
+
+## Parts
+### L2
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | AC_N       |                                |
+| 2   | SW_N       |                                |
+| 3   | SW_L       |                                |
+| 4   | AC_L       |                                |
+
+### R22
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | SW_N       |                                |
+| 2   | R22_R23    |                                |
+
+### R23
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | SW_L       |                                |
+| 2   | R22_R23    |                                |
+
+### RV1
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | SW_N       |                                |
+| 2   | SW_L       |                                |
+
+### XC3
+Value: 1uF
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | SW_N       |                                |
+| 2   | SW_L       |                                |
+
+### XC4
+Value: 1uF
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | AC_N       |                                |
+| 2   | AC_L       |                                |
+
+### YC1
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | AC_N       |                                |
+| 2   | YC1_YC5    |                                |
+
+### YC5
+Value: ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | AC_L       |                                |
+| 2   | YC1_YC5    |                                |
 
 # Mainboard ST862D-P2
 <img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P2/ST862D-P2_original_schematic.jpg" alt="Schematic ST862D-P2" width="100%">
@@ -19,40 +83,132 @@
 [Schematic ST862-P2](https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P2/ST862D-P2_original_schematic.pdf)
 
 ## Connections
-| Ref. | Connector | Pin | Net        | Description                    |
-|------|-----------|-----|------------|--------------------------------|
-| J1   | ?         | 1   | GND        |                                |
-| J1   | ?         | 2   | SWDAT      |                                |
-| J1   | ?         | 3   | SWCLK      |                                |
-| J1   | ?         | 4   | NC         |                                |
-| J1   | ?         | 5   | NRST       |                                |
-| J1   | ?         | 6   | +3.3V      |                                |
-| J2   | AC9V*2    | 1   | ?          |                                |
-| J2   | AC9V*2    | 2   | ?          |                                |
-| J2   | AC9V*2    | 3   | ?          |                                |
-| J3   | MOTOR     | 1   | ?          |                                |
-| J3   | MOTOR     | 2   | ?          |                                |
-| J3   | MOTOR     | 3   | ?          |                                |
-| J3   | MOTOR     | 4   | ?          |                                |
-| J4   | AC24V     | 1   | ?          |                                |
-| J4   | AC24V     | 2   | ?          |                                |
-| J5   | ?         | 1   | +3.3V      |                                |
-| J5   | ?         | 2   | TX         |                                |
-| J5   | ?         | 3   | RX         |                                |
-| J5   | ?         | 4   | GND        |                                |
-| J5   | ?         | 5   | NRST       |                                |
-| J5   | ?         | 6   | BOOT0      |                                |
-| J6   | TRANS     | 1   | ?          |                                |
-| J6   | TRANS     | 2   | ?          |                                |
-| J7   | AC        | 1   | ?          |                                |
-| J7   | AC        | 2   | ?          |                                |
-| J8   | HEAT      | 1   | ?          |                                |
-| J8   | HEAT      | 2   | ?          |                                |
-| J9   | HAND2     | 1   | ?          |                                |
-| J9   | HAND2     | 2   | ?          |                                |
-| J10  | HAND1     | 1   | ?          |                                |
-| J10  | HAND1     | 2   | ?          |                                |
-| J10  | HAND1     | 3   | ?          |                                |
-| J10  | HAND1     | 4   | ?          |                                |
-| J15  | AC7V      | 1   | ?          |                                |
-| J15  | AV7V      | 2   | ?          |                                |
+### J1 ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | GND        |                                |
+| 2   | SWDAT      |                                |
+| 3   | SWCLK      |                                |
+| 4   | NC         |                                |
+| 5   | NRST       |                                |
+| 6   | +3.3V      |                                |
+
+### J2 AC9V*2
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+| 3   | ?          |                                |
+
+### J3 MOTOR
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+| 3   | ?          |                                |
+| 4   | ?          |                                |
+
+### J4 AC24V
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+### J5 ?
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | +3.3V      |                                |
+| 2   | TX         |                                |
+| 3   | RX         |                                |
+| 4   | GND        |                                |
+| 5   | NRST       |                                |
+| 6   | BOOT0      |                                |
+
+### J6 TRANS
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+### J7 AC
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+### J8 HEAT
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+### J9 HAND2
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+### J10 HAND1
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+| 3   | ?          |                                |
+| 4   | ?          |                                |
+
+### J15 AC7V
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1   | ?          |                                |
+| 2   | ?          |                                |
+
+## Parts
+### S1 Button 1
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S2 Button 2
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S3 Button 3
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S4 Button Air Down
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S5 Button Air Up
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S6 Button Temp Down
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
+### S7 Button Temp Up
+Value: Push Button
+| Pin | Net        | Description                    |
+|-----|------------|--------------------------------|
+| 1,2 | GND        |                                |
+| 3,4 | ?          |                                |
+
