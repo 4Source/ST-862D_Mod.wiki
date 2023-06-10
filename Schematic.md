@@ -68,14 +68,14 @@ Value: ?
 | Pin | Net        | Description                    |
 |-----|------------|--------------------------------|
 | 1   | AC_N       |                                |
-| 2   | YC1_YC5    |                                |
+| 2   | EARTH      |                                |
 
 ### YC5
 Value: ?
 | Pin | Net        | Description                    |
 |-----|------------|--------------------------------|
 | 1   | AC_L       |                                |
-| 2   | YC1_YC5    |                                |
+| 2   | EARTH      |                                |
 
 # Mainboard ST862D-P2
 <img src="https://github.com/4Source/ST-862D_Mod/blob/master/doc/schematic/ST862D-P2/ST862D-P2_original_schematic.jpg" alt="Schematic ST862D-P2" width="100%">
