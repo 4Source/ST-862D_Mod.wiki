@@ -218,6 +218,7 @@ Package: LQFP48 7 x 7 mm
 - [Manufacturer](https://www.arterytek.com/en/product/AT32F421.jsp)
 - [Datasheet](https://github.com/4Source/ST-862D_Mod/blob/master/doc/datasheet/AT32F421_Datasheet-EN.pdf) ([original](https://www.arterytek.com/download/DS/DS_AT32F421_V2.01_EN.pdf))
 - [Reference Manual](https://github.com/4Source/ST-862D_Mod/blob/master/doc/datasheet/AT32F421_Reference_Manual-EN.pdf) ([original](https://www.arterytek.com/download/RM/RM_AT32F421_EN_V2.02.pdf))
+- [Security Library (sLib)](https://www.arterytek.com/download/APNOTE/AN0071_AT32F421_Security_Library_Application_Note_EN_V2.0.0.pdf)
 - [Artery Firmware Library](https://github.com/ArteryTek/AT32F421_Firmware_Library)
 
 ***
